@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the Eleventh Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Eleventh Circuit, United States, which global-law reads at `united-states/ca11/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Eleventh Circuit, United States, which global-law reads at `united-states/federal/ca11/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the Eleventh Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 40,381 decisions from 1981-11-03 to the end of the source.
